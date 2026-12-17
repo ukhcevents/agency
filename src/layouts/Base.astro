@@ -1,0 +1,30 @@
+---
+interface Props {
+  title: string;
+  current: 'home' | 'shows' | 'releases' | 'contact' | 'archive';
+}
+
+const { title, current } = Astro.props;
+---
+
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{title}</title>
+    <link rel="stylesheet" type="text/css" href="/assets/style.css" />
+    <link rel="stylesheet" type="text/css" href="/assets/webfont.css" />
+  </head>
+  <body>
+    <img class="logo" src="/assets/logo.webp" alt="Agency logo" />
+    <nav class="menu" aria-label="Primary">
+      {current === 'home' ? <a class="current" aria-current="page">HOME</a> : <a href="/">HOME</a>}
+      {current === 'shows' ? <a class="current" aria-current="page">SHOWS</a> : <a href="/shows/">SHOWS</a>}
+      {current === 'releases' ? <a class="current" aria-current="page">RELEASES</a> : <a href="/releases/">RELEASES</a>}
+      {current === 'contact' ? <a class="current" aria-current="page">CONTACT</a> : <a href="/contact/">CONTACT</a>}
+    </nav>
+
+    <slot />
+  </body>
+</html>

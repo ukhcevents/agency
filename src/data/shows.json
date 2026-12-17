@@ -1,0 +1,114 @@
+[
+  {
+    "id": "2026-10-30-pest-control-birmingham",
+    "title": "PEST CONTROL",
+    "date": "2026-10-30",
+    "venue": "Muthers, Birmingham",
+    "image": "/assets/shows/2026-10-30.webp"
+  },
+  {
+    "id": "2026-10-29-pest-control-manchester",
+    "title": "PEST CONTROL",
+    "date": "2026-10-29",
+    "venue": "Niamos, Manchester",
+    "image": "/assets/shows/2026-10-29.webp"
+  },
+  {
+    "id": "2026-10-25-special-move-london",
+    "title": "SPECIAL MOVE",
+    "date": "2026-10-25",
+    "venue": "Number 90 Lock, London",
+    "image": "/assets/shows/2026-10-25.webp"
+  },
+  {
+    "id": "2026-08-07-united-and-strong-london",
+    "title": "UNITED & STRONG",
+    "date": "2026-08-07",
+    "venue": "Number 90 Lock, London",
+    "image": "/assets/shows/2026-08-07.webp"
+  },
+  {
+    "id": "2026-08-04-merauder-brighton",
+    "title": "MERAUDER",
+    "date": "2026-08-04",
+    "venue": "Hope & Ruin, Brighton",
+    "image": "/assets/shows/2026-08-04.webp"
+  },
+  {
+    "id": "2026-06-20-knuckledust-london",
+    "title": "KNUCKLEDUST",
+    "date": "2026-06-20",
+    "venue": "The Underworld, London",
+    "image": "/assets/shows/2026-06-20.webp"
+  },
+  {
+    "id": "2026-05-22-angel-dust-london",
+    "title": "ANGEL DU$T",
+    "date": "2026-05-22",
+    "venue": "100 Club, London",
+    "image": "/assets/shows/2026-05-22.webp"
+  },
+  {
+    "id": "2026-04-29-sin-against-sin-london",
+    "title": "SIN AGAINST SIN",
+    "date": "2026-04-29",
+    "venue": "New River Studios, London",
+    "image": "/assets/shows/2026-04-29.webp"
+  },
+  {
+    "id": "2026-04-28-division-of-mind-brighton",
+    "title": "DIVISION OF MIND",
+    "date": "2026-04-28",
+    "venue": "Dust, Brighton",
+    "image": "/assets/shows/2026-04-28.webp"
+  },
+  {
+    "id": "2026-04-18-bodybag-london",
+    "title": "BODYBAG",
+    "date": "2026-04-18",
+    "venue": "Chat's Palace, London",
+    "image": "/assets/shows/2026-04-18.webp"
+  },
+  {
+    "id": "2026-02-06-sorcerer-london",
+    "title": "SORCERER",
+    "date": "2026-02-06",
+    "venue": "The Black Heart, London",
+    "image": "/assets/shows/2026-02-06.webp"
+  },
+  {
+    "id": "2026-01-17-reality-unfolds-london",
+    "title": "REALITY UNFOLDS",
+    "date": "2026-01-17",
+    "venue": "New Cross Inn, London",
+    "image": "/assets/shows/2026-01-17.webp"
+  },
+  {
+    "id": "2026-01-10-agency-london",
+    "title": "AGENCY",
+    "date": "2026-01-10",
+    "venue": "The Dev, London",
+    "image": "/assets/shows/2026-01-10.webp"
+  },
+  {
+    "id": "2025-11-01-ironed-out-kent",
+    "title": "IRONED OUT",
+    "date": "2025-11-01",
+    "venue": "The Star, Kent",
+    "image": "/assets/shows/2025-11-01.webp"
+  },
+  {
+    "id": "2025-08-29-bn1-x-lbu-brighton",
+    "title": "BN1 X LBU",
+    "date": "2025-08-29",
+    "venue": "Daltons, Brighton",
+    "image": "/assets/shows/2025-08-29.webp"
+  },
+  {
+    "id": "2025-08-23-cut-and-run-london",
+    "title": "CUT & RUN",
+    "date": "2025-08-23",
+    "venue": "Signature Brew, London",
+    "image": "/assets/shows/2025-08-23.webp"
+  }
+]

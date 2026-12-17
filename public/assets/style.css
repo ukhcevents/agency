@@ -1,0 +1,246 @@
+@font-face {
+	font-family: 'Hermit';
+	src: url('./fonts/HurmitNerdFontMono-Regular.otf') format('opentype');
+}
+
+@font-face {
+	font-family: "Straczynski";
+	src: url("./fonts/Straczynski Bold.woff2")format("woff2");
+}
+
+html {
+	box-sizing: border-box;
+}
+
+body {
+	color: #d4be98;
+	background-color: #32302f;
+	font-family: 'Hermit';
+	text-align: center;
+}
+
+p.index {
+	text-align: center;
+	max-width: 75%;
+	margin: 0 auto;
+	padding: 12px 0 20px;
+}
+
+img {
+	max-width: 50%;
+	max-height: 300px;
+	width: auto;
+	height: auto;
+	border: 1px solid #d4be98;
+	border-radius: 6px;
+}
+
+img.logo {
+	max-width: 100%;
+	max-height: 100px;
+	border: none;
+	border-radius: 0;
+}
+
+img.band {
+	max-width: 75%;
+	max-height: 600px;
+	width: auto;
+	height: auto;
+	border: none;
+	border-radius: 0;
+	padding: 20px;
+}
+
+a {
+	color: #d4be98;
+	text-decoration: none;
+}
+
+a:focus-visible {
+	outline: 2px solid #d8a657;
+	outline-offset: 3px;
+	border-radius: 2px;
+}
+
+.menu a:hover {
+	color: #252423;
+}
+
+.menu a:focus-visible {
+	outline-color: #d8a657;
+	background-color: rgba(216, 166, 87, 0.15);
+}
+
+a.current,
+a.current:hover {
+	color: #32302f;
+}
+
+p.index > a.highlight {
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+p.index > a.highlight:hover,
+p.index > a.highlight:focus-visible {
+	color: #e78a4e;
+}
+
+i {
+	display: inline-block;
+	font-size: 2rem;
+	padding: 10px;
+	transition: transform 0.1s ease, color 0.1s ease;
+	max-height: 50px;
+}
+
+i:hover,
+i:focus,
+.rucktion-icon:hover,
+.rucktion-icon:focus {
+	transform: scale(1.1);
+	color: #d8a657;
+	fill: #d8a657;
+}
+
+i:focus-visible,
+a:focus-visible .rucktion-icon {
+	outline: 2px solid #d8a657;
+	outline-offset: 3px;
+	border-radius: 4px;
+}
+
+.hidden {
+	display: none;
+}
+
+.menu {
+	display: flex;
+	justify-content: center;
+	gap: 12px;
+	background-color: #504945;
+	font-family: "Straczynski";
+	margin-bottom: 20px;
+	flex-wrap: wrap;
+	padding: 0 8px;
+}
+
+.menu a {
+	margin: 0.5rem 0;
+}
+
+.row {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	text-align: left;
+	max-width: 500px;
+	margin: 20px auto 10px auto;
+	border: 1px solid #d4be98;
+	padding: 1rem;
+	border-radius: 6px;
+}
+
+.row img {
+	order: 2;
+}
+
+.row h3 {
+	font-family: "Straczynski";
+	font-size: 16px;
+}
+
+.content {
+	flex: 1;
+	order: 1;
+}
+
+.highlight {
+	color: #d8a657;
+}
+
+ul.index {
+	list-style: none;
+	padding: 0;
+}
+
+.release .icons {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-right: 16px;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+#contact-icons {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.release .icons i {
+	font-size: 3.5rem;
+	padding: 0;
+}
+
+.rucktion-icon {
+	height: 50px;
+	width: 50px;
+	transition: transform 0.1s ease, color 0.1s ease;
+}
+
+svg {
+	padding: 0px;
+	fill: #d4be98;
+}
+
+@media (max-width: 560px) {
+	p.index {
+		max-width: 92%;
+	}
+
+	img.band {
+		max-width: 92%;
+		padding: 10px;
+	}
+
+	.row {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 10px;
+	}
+
+	.row img {
+		order: 1;
+		max-width: 100%;
+		max-height: none;
+		width: 100%;
+	}
+
+	.row .content {
+		order: 2;
+	}
+
+	.release .icons {
+		justify-content: flex-start;
+		padding-right: 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	i,
+	.rucktion-icon {
+		transition: none;
+	}
+
+	i:hover,
+	i:focus,
+	.rucktion-icon:hover,
+	.rucktion-icon:focus {
+		transform: none;
+	}
+}

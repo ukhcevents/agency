@@ -1,0 +1,30 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const today = new Date();
+today.setHours(0, 0, 0, 0);
+
+const shows = (await getCollection('shows'))
+  .filter((show) => show.data.date.getTime() >= today.getTime())
+  .sort((a, b) => a.data.date.getTime() - b.data.date.getTime());
+---
+
+<Base title="Agency - Upcoming Shows" current="shows">
+  <p class="index">All the shows we have coming up. To view our show history, visit the <a class="highlight" href="/archive/">archive</a>.</p>
+
+  {shows.length === 0 ? (
+    <p class="index">No upcoming shows right now.</p>
+  ) : (
+    shows.map(({ data }) => (
+      <div class="row">
+        <img src={data.image} alt={`${data.title} show flyer`} />
+        <div class="content">
+          <h3>{data.title}</h3>
+          <p class="highlight">{data.date.toISOString().slice(0, 10)}</p>
+          <p>{data.venue}</p>
+        </div>
+      </div>
+    ))
+  )}
+</Base>

@@ -1,0 +1,42 @@
+---
+import RucktionIcon from './RucktionIcon.astro';
+
+interface Props {
+  title: string;
+  date: Date;
+  image: string;
+  bandcamp?: string;
+  spotify?: string;
+  rucktion?: string;
+}
+
+const { title, date, image, bandcamp, spotify, rucktion } = Astro.props;
+const dateText = date.toISOString().slice(0, 10);
+---
+
+<div class="row release">
+  <img src={image} alt={`${title} cover`} />
+  <div class="content">
+    <h3>{title}</h3>
+    <p class="highlight">{dateText}</p>
+    <div class="icons">
+      {bandcamp && (
+        <a href={bandcamp} target="_blank" rel="noopener noreferrer" aria-label={`${title} on Bandcamp`}>
+          <i class="nf nf-fa-bandcamp"></i>
+        </a>
+      )}
+      {spotify && (
+        <a href={spotify} target="_blank" rel="noopener noreferrer" aria-label={`${title} on Spotify`}>
+          <i class="nf nf-md-spotify"></i>
+        </a>
+      )}
+      {rucktion && (
+        <a href={rucktion} target="_blank" rel="noopener noreferrer" aria-label={`${title} on Rucktion`}>
+          <i>
+            <RucktionIcon />
+          </i>
+        </a>
+      )}
+    </div>
+  </div>
+</div>

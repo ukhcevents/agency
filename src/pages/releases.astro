@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import ReleaseCard from '../components/ReleaseCard.astro';
+
+const releases = (await getCollection('releases')).sort(
+  (a, b) => b.data.date.getTime() - a.data.date.getTime(),
+);
+---
+
+<Base title="Agency - Releases" current="releases">
+  {releases.map(({ data }) => (
+    <ReleaseCard
+      title={data.title}
+      date={data.date}
+      image={data.image}
+      bandcamp={data.bandcamp}
+      spotify={data.spotify}
+      rucktion={data.rucktion}
+    />
+  ))}
+</Base>

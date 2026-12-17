@@ -1,0 +1,20 @@
+[
+  {
+    "id": "counterattack",
+    "title": "COUNTERATTACK",
+    "date": "2026-07-31",
+    "image": "/assets/releases/Counterattack.webp",
+    "bandcamp": "https://agencyldn.bandcamp.com/album/counterattack",
+    "spotify": "https://open.spotify.com/album/1mUkSksfqv1VRf5HrTnzFX",
+    "rucktion": "https://www.rucktion.com/bands/agency"
+  },
+  {
+    "id": "life-will-kill",
+    "title": "LIFE WILL KILL",
+    "date": "2025-08-21",
+    "image": "/assets/releases/Life_Will_Kill.webp",
+    "bandcamp": "https://agencyldn.bandcamp.com/album/life-will-kill",
+    "spotify": "https://open.spotify.com/album/36JHf3zjuQZhxmUha3RVyF",
+    "rucktion": "https://www.rucktion.com/bands/agency"
+  }
+]
